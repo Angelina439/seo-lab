@@ -1,0 +1,38 @@
+body {
+  font-family: 'Manrope', sans-serif;
+  margin: 0;
+  color: #1a1a1a;
+  background: #fafafa;
+}
+header {
+  background: #1a1a1a;
+  padding: 20px 40px;
+}
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 24px;
+}
+nav a:hover {
+  color: #ffb74d;
+}
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+.works {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+.works img {
+  width: 300px;
+  border-radius: 12px;
+  margin-right: 20px;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777777;
+}
