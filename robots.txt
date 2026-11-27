@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /seo-lab/css/
+Disallow: /seo-lab/js/
+Disallow: /seo-lab/images/
+Allow: /seo-lab/
+
+Sitemap: https://angelina439.github.io/seo-lab/sitemap.xml
